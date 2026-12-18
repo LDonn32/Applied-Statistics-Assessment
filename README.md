@@ -22,7 +22,8 @@ plots and lines of best fit.
 ```text                                                                                                                   
 Applied-Statistics-Assessment/                                                                                            
 ├── problems.ipynb       # Main analysis notebook                                                                         
-├── requirements.txt     # Python dependencies                                                                            
+├── requirements.txt     # Python dependencies   
+├── AGENTS.md            # Guidelines for AI agents                                                                          
 └── README.md            # Project overview and setup guide                                                               
 ```                                                                                                                       
                                                                                                             
